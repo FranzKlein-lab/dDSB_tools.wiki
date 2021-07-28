@@ -1,4 +1,4 @@
-# Glossary
+# Input formats
 
 ## Depth per position (dpp)
 **Dpp tables** consist of the following columns by default: chrom, position, norm_depth_plus, norm_depth_minus, mult_plus, mult_minus, depth_plus, depth_minus.  Usually only the first 4 columns are used. (When strand-specific information is not needed, scripts will convert dpp tables to a simplified format, chrom - position - depth.)<br/><br/>
