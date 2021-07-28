@@ -1,7 +1,7 @@
 # Input formats
 
 ## Depth per position (dpp)
-**Dpp tables** consist of the following columns by default: chrom, position, norm_depth_plus, norm_depth_minus, mult_plus, mult_minus, depth_plus, depth_minus.  Usually only the first 4 columns are used. (When strand-specific information is not needed, scripts will convert dpp tables to a simplified format, chrom - position - depth.)<br/><br/>
+**Dpp tables** consist of the following columns (by default): chrom, position, norm_depth_plus, norm_depth_minus, mult_plus, mult_minus, depth_plus, depth_minus.  Usually only the first 4 columns are used. (When strand-specific information is not needed, scripts will convert dpp tables to a simplified format, chrom - position - depth.)<br/><br/>
 **_chrom_** .. Chromosome id; conversion of e.g. Roman numbers to Arabic numerals is highly recommended.<br/>
 **_position_** .. Coordinate (base position), 0-based (starting with 0). In case of '5prime_dpp', only the 5'-ends of the read alignments are reported.<br/>
 **_norm_depth_plus/minus_** .. (Multiple-hit) normalized plus (Watson) or minus (Crick) read counts. Normalization occurs in case of multiple-hit alignments by dividing the read counts by the summed number of hits.<br/>
